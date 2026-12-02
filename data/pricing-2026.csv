@@ -1,0 +1,21 @@
+category,service,tier,billing_cycle,official_us_price_usd,free_tier,key_2026_note,official_source,last_verified,reference_guide
+AI Chat,ChatGPT (OpenAI),Plus,monthly,20.00,Yes (capped),Includes Codex CLI rolling 5h allowance & standard reasoning,https://openai.com/chatgpt/pricing/,2026-12-01,https://aitopup.io/blog/chatgpt-pricing/
+AI Chat,ChatGPT (OpenAI),Pro,monthly,200.00,Yes (capped),High-volume reasoning & extended Codex limits,https://openai.com/chatgpt/pricing/,2026-12-01,https://aitopup.io/blog/chatgpt-pricing/
+AI Chat,Claude (Anthropic),Pro,monthly,20.00,Yes (capped),$17/mo billed annually; includes Claude Code CLI in rolling windows,https://claude.com/pricing,2026-12-01,https://aitopup.io/blog/claude-pro-vs-max/
+AI Chat,Claude (Anthropic),Max,monthly,100.00,Yes (capped),5x Pro usage capacity; top $200/mo tier renamed Ultra,https://claude.com/pricing,2026-12-01,https://aitopup.io/blog/claude-pro-vs-max/
+AI Chat,Google AI (Gemini),Google AI Pro,monthly,19.99,Yes,Bundles Gemini Pro & Google One cloud storage,https://one.google.com/about/google-ai-plans/,2026-12-01,https://aitopup.io/blog/gemini-thinking-vs-pro/
+AI Coding,Cursor,Plus,monthly,8.00,Yes (Hobby),Native Cursor/Grok model pool only; legacy Pro renamed Premium,https://cursor.com/pricing,2026-12-01,https://aitopup.io/blog/cursor-vs-claude-code/
+AI Coding,Cursor,Premium,monthly,30.00,Yes (Hobby),Adds prepaid credit pool for third-party Claude/GPT/Gemini models,https://cursor.com/pricing,2026-12-01,https://aitopup.io/blog/cursor-vs-claude-code/
+AI Coding,Cursor,Super,monthly,100.00,Yes (Hobby),Higher credit allowance for heavy daily IDE + Cloud Agent usage,https://cursor.com/pricing,2026-12-01,https://aitopup.io/blog/cursor-vs-claude-code/
+AI API,DeepSeek,V4.1 Flash (Off-Peak Input / Output per 1M),payg,0.15 / 0.60,No,Cache hit $0.003/1M (50x cheaper); peak 01:00-04:00 & 06:00-10:00 UTC Mon-Fri doubles rates,https://api-docs.deepseek.com/,2026-12-01,https://aitopup.io/blog/deepseek-api-pricing/
+AI API,DeepSeek,V4 Pro (Off-Peak Input / Output per 1M),payg,0.66 / 1.98,No,Cache hit $0.022/1M; 1M context window; 500 concurrent requests,https://api-docs.deepseek.com/,2026-12-01,https://aitopup.io/blog/deepseek-api-pricing/
+Productivity,Notion,Plus,monthly_annual,10.00,Yes (1000-block team cap),$12/mo billed monthly; standalone Notion AI add-on retired for new Plus workspaces,https://www.notion.com/pricing,2026-12-01,https://aitopup.io/blog/notion-pricing/
+Productivity,Notion,Business,monthly_annual,20.00,Yes,$24/mo billed monthly; bundles full Notion AI features,https://www.notion.com/pricing,2026-12-01,https://aitopup.io/blog/notion-pricing/
+Cloud Storage,Dropbox,Plus (2 TB),monthly_annual,9.99,Yes (2 GB),$11.99/mo billed monthly; annual billing saves ~16-20%,https://www.dropbox.com/plans,2026-12-01,https://aitopup.io/blog/dropbox-pricing/
+Cloud Storage,Dropbox,Standard (3 TB+ pooled),monthly_annual,15.00,Yes (2 GB),Per user/month billed annually for teams,https://www.dropbox.com/plans,2026-12-01,https://aitopup.io/blog/dropbox-pricing/
+Hi-Res Audio,Tidal,Individual,monthly,11.99,No (US),Raised from $10.99 to $11.99 in Aug 2026; 24-bit/192kHz FLAC + Dolby Atmos; MQA retired,https://tidal.com/pricing,2026-12-01,https://aitopup.io/blog/tidal-vs-qobuz/
+Hi-Res Audio,Qobuz,Studio Solo,monthly_annual,10.83,Trial only,~$129.99/yr ($12.99/mo monthly); Sublime ~$179.99/yr adds DRM-free store discounts,https://www.qobuz.com/us-en/music/streaming/offers,2026-12-01,https://aitopup.io/blog/qobuz-vs-spotify/
+AI Audio,Suno AI,Pro,monthly_annual,8.00,Yes (50 credits/day non-commercial),$10/mo monthly; separate generation credits & 20/mo download cap,https://suno.com/pricing,2026-12-01,https://aitopup.io/blog/suno-pricing/
+AI Audio,Suno AI,Premier,monthly_annual,24.00,Yes,$30/mo monthly; higher credits & 60/mo download cap,https://suno.com/pricing,2026-12-01,https://aitopup.io/blog/suno-pricing/
+Creator Tools,vidIQ,Boost,yearly,199.00,Yes (150 AI credits),~$16.58/mo for 1 YouTube channel (2000 AI credits); MAX is $468/yr,https://vidiq.com/pricing/,2026-12-01,https://aitopup.io/blog/vidiq-vs-tubebuddy/
+SEO Tools,WooRank,Pro,monthly,89.99,Trial only,$639/yr annual (1 site); Premium $199.99/mo ($1599/yr) unlocks white-label PDFs,https://www.woorank.com/en/pricing,2026-12-01,https://aitopup.io/blog/woorank-pricing/
